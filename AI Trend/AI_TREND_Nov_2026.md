@@ -1,3 +1,13 @@
+## 2026.11.29 (일)
+**[OpenAI, 행렬 곱셈 연산량 난제 해결 주장](https://www.aitimes.com/news/articleView.html?idxno=217818)** ```AI``` ```OpenAI```
+
+* 2026.11.24일 (현지시각) OpenAI가 [The matrix multiplication exponent is nine fourths](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md) 라는 논문을 공개했다.
+  * 이 논문은 **AI 연산 등에 활용되는 행렬 곱셈의 최소 연산량** 관련 논문이다.
+  * 논문 작성에 사용된 모델은 **OpenAI의 미공개 AI 모델** 이다.
+* 상세 내용은 다음과 같다.
+  * $n$차원 행렬 2개의 곱셈에 필요한 연산량 (행렬 곱셈 지수) 은 **최소 $n^{2.25}$ 이고,** 그 미만으로 줄이지 못한다.
+  * OpenAI는 2026.10월 행렬 곱셈 지수를 2.25로 한 연구 결과를 공개한 바 있다.
+
 ## 2026.11.28 (토)
 **[AI 세대 대학생, 못 따라가는 교수들](https://n.news.naver.com/mnews/article/001/0016468606?sid=102)** ```AI```
 
