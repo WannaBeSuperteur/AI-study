@@ -5,6 +5,7 @@
 * AI 에이전트 출시
   * [메타 '뮤즈' 한국 상륙, 피클/닷츠와 경쟁한다](https://n.news.naver.com/mnews/article/293/0000094581?sid=105) 
   * [앤트로픽, AI 비서 '클로드 듀엣' 출시](https://n.news.naver.com/mnews/article/003/0014377408?sid=105)
+  * [모두의 AI, 2026.12.15일 서비스 개시](https://n.news.naver.com/mnews/article/001/0016497967?sid=105)
 
 ## 2026.12.10 (목)
 **[수원시, AI로 포트홀 찾고 도로 관리한다](https://n.news.naver.com/mnews/article/016/0002735084?sid=100)** ```AI```
