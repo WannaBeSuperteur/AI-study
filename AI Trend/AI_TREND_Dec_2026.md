@@ -2,6 +2,7 @@
 
 * AI 모델 출시
   * [OpenAI, GPT-6.3 모델 공개](https://n.news.naver.com/mnews/article/003/0014379439?sid=105)
+  * [구글, 보안 특화 AI 모델 '제미나이 티타늄' 공개](https://n.news.naver.com/mnews/article/003/0014388645?sid=105)
 * AI 에이전트 출시
   * [메타 '뮤즈' 한국 상륙, 피클/닷츠와 경쟁한다](https://n.news.naver.com/mnews/article/293/0000094581?sid=105) 
   * [앤트로픽, AI 비서 '클로드 듀엣' 출시](https://n.news.naver.com/mnews/article/003/0014377408?sid=105)
