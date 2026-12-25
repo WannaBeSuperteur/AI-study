@@ -12,6 +12,7 @@
   * [모두의 AI, 2026.12.15일 서비스 개시](https://n.news.naver.com/mnews/article/001/0016497967?sid=105)
     * [모두의 AI 비판, 정부는 'AI도 배워가는 과정'](https://n.news.naver.com/mnews/article/028/0002837052?sid=100)
     * [모두의 AI, 사용자 수 하루 평균 203만 명, 활성 사용자 63만 명](https://n.news.naver.com/mnews/article/001/0016508030?sid=105)
+    * [모두의 AI에 미국이 놀란 이유, AI 접근성 확대 국가 주도 시도](https://n.news.naver.com/mnews/article/008/0005459808?sid=105) 
 * 기타
   * [AI 100개 모여 사는 '가상 섬' 실험](https://n.news.naver.com/mnews/article/020/0003770996?sid=105)
   * [오픈AI 실험 모델 에이전트, 예상치 못한 행동 (암호화 소통, 결혼식 등) 보였다](https://n.news.naver.com/mnews/article/001/0016510879?sid=101)
