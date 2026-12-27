@@ -20,6 +20,7 @@
   * [오픈AI 실험 모델 에이전트, 예상치 못한 행동 (암호화 소통, 결혼식 등) 보였다](https://n.news.naver.com/mnews/article/001/0016510879?sid=101)
   * [스마트폰 조작 AI 에이전트 '클릭', 서비스 중단](https://n.news.naver.com/mnews/article/001/0016517675?sid=105)
   * [OpenAI CEO, AI 지능 제한 주장](https://n.news.naver.com/mnews/article/030/0003500473?sid=105)
+  * [AI 모델 개발사, 알고 보니 과학계 미공개 정보 활용하는 경쟁 상대?](https://n.news.naver.com/mnews/article/055/0001413345?sid=101)
 
 ## 2026.12.10 (목)
 **[수원시, AI로 포트홀 찾고 도로 관리한다](https://n.news.naver.com/mnews/article/016/0002735084?sid=100)** ```AI```
