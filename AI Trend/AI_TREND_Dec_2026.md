@@ -24,6 +24,7 @@
   * [AI 일상화될수록 인간의 판단력, 전문성이 중요해진다](https://n.news.naver.com/mnews/article/277/0005861292?sid=103)
   * [클로드, 개인정보 무단 수집 논란](https://n.news.naver.com/mnews/article/001/0016524550?sid=104)
   * [구글 제미나이 4 코드 해킹, **가중치 (모델) 유출 여부** 관심](https://n.news.naver.com/mnews/article/015/0005371274?sid=104)
+  * [카카오, AI 에이전트 결제/계약 시 사람 승인 의무 윤리 기준 적용](https://n.news.naver.com/mnews/article/003/0014416918?sid=105)
 
 ## 2026.12.10 (목)
 **[수원시, AI로 포트홀 찾고 도로 관리한다](https://n.news.naver.com/mnews/article/016/0002735084?sid=100)** ```AI```
